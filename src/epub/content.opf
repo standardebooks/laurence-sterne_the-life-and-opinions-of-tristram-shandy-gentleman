@@ -32,18 +32,18 @@
 		<dc:title id="title">The Life and Opinions of Tristram Shandy, Gentleman</dc:title>
 		<meta property="file-as" refines="#title">Life and Opinions of Tristram Shandy, Gentleman, The</meta>
 		<dc:subject id="subject-1">Stream of consciousness fiction</dc:subject>
-		<dc:subject id="subject-2">Experimental fiction</dc:subject>
-		<dc:subject id="subject-3">Fiction--Authorship--Fiction</dc:subject>
-		<dc:subject id="subject-4">Infants--Fiction</dc:subject>
-		<dc:subject id="subject-5">Fetus--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85128571</meta>
+		<dc:subject id="subject-2">Experimental fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh86005295</meta>
+		<dc:subject id="subject-3">Fiction--Authorship--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008120422</meta>
+		<dc:subject id="subject-4">Infants--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008104616</meta>
+		<dc:subject id="subject-5">Fetus--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008120421</meta>
 		<meta property="schema:genre">Fiction</meta>
